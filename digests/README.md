@@ -2,8 +2,9 @@
 
 Mobile-app CVEs by day (UTC, NVD publish date), with the store links. Only days that have any are listed; every day processed has a file here.
 
-## 2026-12: 76 mobile-app CVEs · [CSV](../data/2026-12.csv)
+## 2026-12: 78 mobile-app CVEs · [CSV](../data/2026-12.csv)
 
+- [2026-12-13](2026-12-13.md): 1 (Hippoo Mobile App for WooCommerce)
 - [2026-12-10](2026-12-10.md): 2 (Lenovo LeStore, SMS Forwarder)
 - [2026-12-09](2026-12-09.md): 49 (Element X Android, Google Chrome, Kahf Browser)
 - [2026-12-08](2026-12-08.md): 23 (Aerodome, Building X Access, Firefox for Android, Flock Safety, Microsoft Authenticator, Microsoft Office for Android +2 more)
