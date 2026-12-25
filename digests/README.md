@@ -2,8 +2,14 @@
 
 Mobile-app CVEs by day (UTC, NVD publish date), with the store links. Only days that have any are listed; every day processed has a file here.
 
-## 2026-12: 94 mobile-app CVEs · [CSV](../data/2026-12.csv)
+## 2026-12: 111 mobile-app CVEs · [CSV](../data/2026-12.csv)
 
+- [2026-12-24](2026-12-24.md): 1 (ポビークリーニング)
+- [2026-12-23](2026-12-23.md): 2 (EFence, eBA Mobil Uygulama)
+- [2026-12-22](2026-12-22.md): 1 (HCL Verse)
+- [2026-12-21](2026-12-21.md): 1 (Shandong School App)
+- [2026-12-20](2026-12-20.md): 8 (EmergencySOS, Reminder, Samsung Cloud, Samsung Plus, Samsung Reminder, Samsung Search +1 more)
+- [2026-12-18](2026-12-18.md): 4 (SIBIONICS GS3, Sinocare iCan CGM, iCan CGM)
 - [2026-12-16](2026-12-16.md): 16 (Google Chrome, LINE, Lenovo Smart Paper)
 - [2026-12-13](2026-12-13.md): 1 (Hippoo Mobile App for WooCommerce)
 - [2026-12-10](2026-12-10.md): 2 (Lenovo LeStore, SMS Forwarder)
