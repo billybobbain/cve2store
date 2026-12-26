@@ -2,8 +2,9 @@
 
 Mobile-app CVEs by day (UTC, NVD publish date), with the store links. Only days that have any are listed; every day processed has a file here.
 
-## 2026-12: 111 mobile-app CVEs · [CSV](../data/2026-12.csv)
+## 2026-12: 114 mobile-app CVEs · [CSV](../data/2026-12.csv)
 
+- [2026-12-25](2026-12-25.md): 3 (JPKI利用者ソフト for Android, KDE Connect, Sleipnir Mobile)
 - [2026-12-24](2026-12-24.md): 1 (ポビークリーニング)
 - [2026-12-23](2026-12-23.md): 2 (EFence, eBA Mobil Uygulama)
 - [2026-12-22](2026-12-22.md): 1 (HCL Verse)
