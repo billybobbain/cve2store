@@ -2,6 +2,9 @@
 
 Mobile-app CVEs by day (UTC, NVD publish date), with the store links. Only days that have any are listed; every day processed has a file here.
 
+## 2027-01: 0 mobile-app CVEs
+
+
 ## 2026-12: 116 mobile-app CVEs · [CSV](../data/2026-12.csv)
 
 - [2026-12-28](2026-12-28.md): 2 (Mattermost)
